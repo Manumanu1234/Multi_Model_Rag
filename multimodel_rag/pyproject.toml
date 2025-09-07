@@ -1,0 +1,24 @@
+[project]
+name = "multimodel-rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "dotenv>=0.9.9",
+    "faiss-cpu>=1.12.0",
+    "fastapi>=0.116.1",
+    "langchain-community>=0.3.29",
+    "langchain-google-genai>=2.1.10",
+    "langgraph>=0.6.6",
+    "pillow>=11.3.0",
+    "psycopg2>=2.9.10",
+    "pymupdf>=1.26.4",
+    "python-multipart>=0.0.20",
+    "scikit-learn>=1.7.1",
+    "sqlalchemy>=2.0.43",
+    "streamlit>=1.49.1",
+    "torch>=2.8.0",
+    "transformers>=4.56.1",
+    "uvicorn>=0.35.0",
+]
